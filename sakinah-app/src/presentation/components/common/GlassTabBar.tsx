@@ -8,12 +8,6 @@ import { View, TouchableOpacity, Text, StyleSheet } from 'react-native';
 import { BlurView } from 'expo-blur';
 import * as Haptics from 'expo-haptics';
 import { Theme } from '../../../core/theme';
-import Animated, {
-  useAnimatedStyle,
-  withSpring,
-  withTiming,
-  interpolate,
-} from 'react-native-reanimated';
 
 interface TabItem {
   id: string;
@@ -49,7 +43,7 @@ export const GlassTabBar: React.FC<GlassTabBarProps> = ({ tabs, activeTab, onTab
               onPress={() => handleTabPress(tab.id)}
               activeOpacity={0.7}
             >
-              <Animated.View
+              <View
                 style={[
                   styles.tabContent,
                   isActive && styles.tabContentActive,
@@ -66,7 +60,7 @@ export const GlassTabBar: React.FC<GlassTabBarProps> = ({ tabs, activeTab, onTab
                 >
                   {tab.label}
                 </Text>
-              </Animated.View>
+              </View>
             </TouchableOpacity>
           );
         })}
@@ -82,6 +76,9 @@ const styles = StyleSheet.create({
     left: Theme.spacing.medium,
     right: Theme.spacing.medium,
     borderRadius: Theme.borderRadius.xLarge,
+    backgroundColor: 'rgba(255, 255, 255, 0.94)',
+    borderWidth: 1,
+    borderColor: 'rgba(15, 23, 42, 0.08)',
     overflow: 'hidden',
     shadowColor: '#000',
     shadowOffset: { width: 0, height: -4 },
