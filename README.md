@@ -20,6 +20,12 @@ The ultimate goal of Sakinah is not user retention, but **user transformation**.
 4. **User Empowerment**: Every suggestion can be verified in the built-in library
 5. **Culturally Aware**: Designed with Bangladeshi Muslim perspective in mind
 
+## Screenshots
+
+| Private Sanctuary Journal | 99 Names Vault | Spaced-Repetition Learning |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/sanctuary.webp" alt="Sakinah Private Journal" width="240" /> | <img src="docs/screenshots/names.webp" alt="Sakinah 99 Names" width="240" /> | <img src="docs/screenshots/learning.webp" alt="Sakinah Learning Path" width="240" /> |
+
 ## Key Features
 
 ### 🔒 The Sanctuary (Private Journal)
